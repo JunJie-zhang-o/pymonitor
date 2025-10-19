@@ -1,0 +1,19 @@
+{
+    "workbench.colorCustomizations": {},
+    "window.title": "20-pymonitor",
+    "claude-code.environmentVariables": [
+        {
+            "name": "ANTHROPIC_API_KEY",
+            "value": "sk-ant-local-ccr-1234567890"
+        },
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "http://127.0.0.1:3456"
+        }
+    ],
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
